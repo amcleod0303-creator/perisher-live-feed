@@ -3,7 +3,10 @@ const fs = require('fs');
 async function scrapePerisher() {
   const urls = {
     lifts: 'https://perisher.com.au',
-    trails: 'https://perisher.com.au'
+    trails: 'https://perisher.com.au',
+    snow: 'https://perisher.com.au',
+    roads: 'https://perisher.com.au',
+    mountainwatch: 'https://mountainwatch.com'
   };
 
   const results = {
