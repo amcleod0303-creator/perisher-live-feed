@@ -1,13 +1,17 @@
 const fs = require('fs');
 
 async function scrapePerisher() {
-  const perisherBase = 'https://perisher.com.au';
+  const perisherDomain = 'https://perisher.com.au';
+  const reportPath = '/reports-cams/reports';
+  const mwDomain = 'https://mountainwatch.com';
+  const mwPath = '/australia/perisher/snow-reports';
+
   const urls = {
-    lifts: `${perisherBase}/lift-report`,
-    trails: `${perisherBase}/trail-status-grooming-report`,
-    snow: `${perisherBase}/snow-report`,
-    roads: `${perisherBase}/road-report`,
-    mountainwatch: 'https://mountainwatch.com'
+    lifts: perisherDomain + reportPath + '/lift-report',
+    trails: perisherDomain + reportPath + '/trail-status-grooming-report',
+    snow: perisherDomain + reportPath + '/snow-report',
+    roads: perisherDomain + reportPath + '/road-report',
+    mountainwatch: mwDomain + mwPath
   };
 
   const results = {
