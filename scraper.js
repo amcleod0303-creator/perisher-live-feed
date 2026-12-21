@@ -1,11 +1,12 @@
 const fs = require('fs');
 
 async function scrapePerisher() {
+  const perisherBase = 'https://perisher.com.au';
   const urls = {
-    lifts: 'https://perisher.com.au',
-    trails: 'https://perisher.com.au',
-    snow: 'https://perisher.com.au',
-    roads: 'https://perisher.com.au',
+    lifts: `${perisherBase}/lift-report`,
+    trails: `${perisherBase}/trail-status-grooming-report`,
+    snow: `${perisherBase}/snow-report`,
+    roads: `${perisherBase}/road-report`,
     mountainwatch: 'https://mountainwatch.com'
   };
 
